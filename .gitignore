@@ -1,0 +1,141 @@
+# Vietnamese Audio Learning Tool - .gitignore
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.staging
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Audio files (don't commit large audio files)
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.aac
+*.wma
+*.avi
+*.mp4
+*.mkv
+*.mov
+
+# Output files
+outputs/
+temp/
+tmp/
+*.tmp
+*.temp
+
+# Generated files
+*.markdown
+*.json
+*.txt
+tmp*.py
+test_*.py
+debug_*.py
+extract_*.py
+*_debug.py
+*_test.py
+
+# Temporary files created by the application
+tmp*.*
+temp*.*
+*_temp.*
+*_tmp.*
+
+# Logs
+*.log
+logs/
+log/
+
+# Cache
+.cache/
+*.cache
+__pycache__/
+
+# Model downloads and cache
+.transformers_cache/
+.huggingface/
+models_cache/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# PyTorch
+*.pth
+*.pt
+
+# TensorFlow
+*.pb
+*.tfrecord
+
+# Gradio temporary files
+gradio_cached_examples/
+gradio_queue.db
+
+# API keys and secrets (extra protection)
+*key*
+*secret*
+*token*
+credentials.json
+service-account.json
+
+# Debug and test directories
+debug_output/
+test_output/
+debug/
